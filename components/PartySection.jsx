@@ -46,7 +46,7 @@ export default function PartySection() {
 
         <Reveal delay={0.1}>
           <p className="venue-title">{v.title}</p>
-          <p className="venue-address">{v.address}</p>
+          {v.address && <p className="venue-address">{v.address}</p>}
           <p className="venue-address" style={{ marginTop: "0.2rem" }}>
             - {v.city} -
           </p>
